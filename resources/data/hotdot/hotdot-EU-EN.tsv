@@ -11431,3 +11431,5 @@
 999010009	DelayedEffect	Stun	False	seta	0	0	999010010	For Checking Reaction Immunity			Not Reaction Immunity Yet			False
 999010010	DelayedEffect	Stun	False	seta	3000	0	999010009	Reaction Immunity			Immune to Reaction, Stagger, Stun.	icon_skills.murderousvent_tex	icon_skills.murderousvent_tex	False
 999010010	Immune	Stun	False	24	3000	0	0	Reaction Immunity			Immune to Reaction, Stagger, Stun.	icon_skills.murderousvent_tex	icon_skills.murderousvent_tex	False
+9027160	Endurance	Debuff	False	perc	16000	0	0.91	Glyph of Enfeeblement (VoC)			Decreases Endurance by $H_W_BAD9%$COLOR_END.	icon_crest.crestactivedefencedown_tex	icon_crest.crestactivedefencedown_tex	True
+9026220	Endurance	Debuff	False	perc	40000	0	0.955	Glyph of Enfeeblement			Decreases Endurance by $H_W_BAD4.5%$COLOR_END.	icon_crest.crestactivedefencedown_tex	icon_crest.crestactivedefencedown_tex	True
